@@ -1,0 +1,5 @@
+PyMuPDF
+Pillow
+numpy
+python-docx
+rapidocr_onnxruntime
